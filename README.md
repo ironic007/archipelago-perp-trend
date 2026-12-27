@@ -26,3 +26,11 @@ book is built for steadiness, not heroics:
 `bot.py` is the live trader (runs on our own infrastructure, state and
 logs outside the repo, orders tagged `mf1.<commit8>.<n>`). `main.py` is
 the sandbox entrypoint: it copies `PREDICTED.json` to `/output`.
+
+## make.fun entry
+
+Entered in [predicted-perps-week-01 on make.fun](https://make.fun/bounty/predicted-perps-week-01).
+
+![make.fun bounty](https://make.fun/badge/predicted-perps-week-01.svg)
+![rank](https://make.fun/badge/predicted-perps-week-01/ironic007/archipelago-perp-trend/rank.svg)
+![reward](https://make.fun/badge/predicted-perps-week-01/ironic007/archipelago-perp-trend/reward.svg)
